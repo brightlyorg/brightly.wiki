@@ -1,4 +1,7 @@
 # Brightly Feature Flags
+
+> This Project was formerly called 'dorkly'. Based on user feedback it has been renamed 💡 
+
 Free Open Source [Feature Flag](https://martinfowler.com/articles/feature-toggles.html) system.
 Brightly is a git-based open source feature flag backend for [LaunchDarkly](https://launchdarkly.com/features/feature-flags/)'s open source [SDKs](https://docs.launchdarkly.com/sdk). It allows you to implement feature flagging consistently across dozens of languages using LaunchDarkly's battle-tested SDKs.
 
